@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OG PSN Names</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #1e90ff;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #1e90ff;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .name {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #1e90ff;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #1e90ff;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>OG PSN Names</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Premium PlayStation Usernames</h2>
+  <p>Rare • Clean • Original</p>
+</section>
+
+<section class="container">
+
+  <div class="card">
+    <div class="name">Comp</div>
+    <div class="price">$150</div>
+    <button onclick="buyName('Comp')">Buy</button>
+  </div>
+
+  <div class="card">
+    <div class="name">Klk</div>
+    <div class="price">$120</div>
+    <button onclick="buyName('Klk')">Buy</button>
+  </div>
+
+  <div class="card">
+    <div class="name">Run</div>
+    <div class="price">$90</div>
+    <button onclick="buyName('Run')">Buy</button>
+  </div>
+
+  <div class="card">
+    <div class="name">Icy</div>
+    <div class="price">$110</div>
+    <button onclick="buyName('Icy')">Buy</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 OG PSN Names | Not affiliated with Sony</p>
+</footer>
+
+<script>
+  function buyName(name) {
+    alert("You selected: " + name + "\\nContact us to complete purchase.");
+  }
+</script>
+
+</body>
+</html>
